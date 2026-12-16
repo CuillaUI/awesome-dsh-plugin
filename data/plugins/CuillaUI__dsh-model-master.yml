@@ -1,0 +1,6 @@
+url: https://github.com/CuillaUI/dsh-model-master
+name: CuillaUI/dsh-model-master
+category: usage
+description:
+  en: 'Turns DSH''s model dropdown into a searchable Spotlight panel with speed probes and a live leaderboard.'
+  zh: '把 DSH 的模型下拉列表接管为可搜索、可测速、可对标全球榜单的 Spotlight 大面板。'

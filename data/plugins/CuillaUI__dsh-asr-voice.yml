@@ -1,0 +1,6 @@
+url: https://github.com/CuillaUI/dsh-asr-voice
+name: CuillaUI/dsh-asr-voice
+category: usage
+description:
+  en: 'Adds browser dictation via local tinyasr CPU transcription and system Chinese read-aloud to DSH.'
+  zh: '为 DSH 添加浏览器录音、本机 tinyasr CPU 零显存转写与系统中文语音朗读。'
